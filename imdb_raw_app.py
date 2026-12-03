@@ -427,8 +427,8 @@ def collect_result(imdb_id, progress=print):
     from imdbinfo import get_movie, get_name, get_all_episodes
     from imdbinfo.locale import set_locale
     from imdbinfo.services import request_graphql_url, GRAPHQL_URL
-    if version('imdbinfo') != '0.16.0':
-        raise ValueError('Use the tested version: python -m pip install imdbinfo==0.16.0')
+    if version('imdbinfo') != '0.16.1':
+        raise ValueError('Use the tested version: python -m pip install imdbinfo==0.16.1')
     set_locale('en')
     steps, sources = [], {}
     progress('Basic data: ' + imdb_id)
